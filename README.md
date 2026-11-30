@@ -22,7 +22,9 @@ Applications Logicielles des SI (Bac+5) **École d'ingénieurs CESI**<img alt="C
 
 ## Projets récents
 
-### [1. Films et musiques]
+### [1. FleetLite]
+
+### [2. Films et musiques]
 
 - **Description :** Une plateforme de streaming en application web
 - **Technologies utilisées :**
@@ -42,7 +44,7 @@ Applications Logicielles des SI (Bac+5) **École d'ingénieurs CESI**<img alt="C
   - <a href="https://github.com/Humanidealife/backoffice" target="_blank">Back-office : module d'administrateur.</a>
   - <a href="https://github.com/Humanidealife/core" target="_blank">Module Core : module d'éléments de base.</a>
 
-### [2. Gestion des contacts]
+### [3. Gestion des contacts]
 
 - **Description :** Une application qui fait la gestion des contacts.
 - **Technologies utilisées :**
@@ -55,7 +57,7 @@ Applications Logicielles des SI (Bac+5) **École d'ingénieurs CESI**<img alt="C
   - <a href="https://wangqian.pro/travail/gestiondescontacts/" target="_blank">Page présentation et téléchagement de cette application</a>
   - <a href="https://github.com/Humanidealife/Gestion_de_contacts" target="_blank">Voici le code open source sur Github</a>
 
-### [3. ParkBuddies]
+### [4. ParkBuddies]
 
 - **Description :**
   Il s'agit d'une application destinée aux parents ayant des enfants âgés de 1 à 10 ans. Son but est de répondre à une difficulté commune pour les parents : ne pas se retrouver seuls lorsqu'ils accompagnent leurs enfants au parc. Ils peuvent y rencontrer d'autres familles et se donner des rendez-vous.
@@ -73,7 +75,7 @@ Applications Logicielles des SI (Bac+5) **École d'ingénieurs CESI**<img alt="C
   - <a href="https://github.com/Humanidealife/ParkBuddies" target="_blank">Code open source sur Github</a>
 
 
-### [4. PoissonBnB]
+### [5. PoissonBnB]
 
 - **Description :** Un site inspiré d'Airbnb, mais au lieu de proposer la location de logements, il offre la possibilité de louer des poissons, incluant une gamme variée de créatures marines, qu'elles proviennent du monde réel ou des dessins animés. L'objectif principal de cette plateforme est de permettre aux utilisateurs de découvrir et de louer des poissons disponibles à la location partout dans le monde, offrant ainsi une expérience unique et immersive pour tous les passionnés de vie aquatique.
 - **Technologies utilisées :**
