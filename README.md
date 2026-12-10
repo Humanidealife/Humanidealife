@@ -23,6 +23,7 @@ Applications Logicielles des SI (Bac+5) **École d'ingénieurs CESI**<img alt="C
 ## Projets récents
 
 ### [1. FleetLite]
+ - <a href="https://github.com/Humanidealife/fleetlite" target="_blank">Code open source sur Github</a>
 
 ### [2. Films et musiques]
 
