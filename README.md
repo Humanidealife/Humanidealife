@@ -23,7 +23,8 @@ Applications Logicielles des SI (Bac+5) **École d'ingénieurs CESI**<img alt="C
 ## Projets récents
 
 ### [1. FleetLite]
-- **Description :** : FleetLite — un logiciel de gestion de flotte : .NET 10, ASP.NET Core, EF Core, Angular, RabbitMQ
+- **Description :** : FleetLite — un logiciel de gestion de flotte
+- **Technologies utilisées :**.NET 10, ASP.NET Core, EF Core, Angular, RabbitMQ
  - <a href="https://github.com/Humanidealife/fleetlite" target="_blank">Code open source sur Github</a>
 
 ### [2. Films et musiques]
