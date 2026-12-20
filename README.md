@@ -28,6 +28,7 @@ Applications Logicielles des SI (Bac+5) **École d'ingénieurs CESI**<img alt="C
 - **Technologies utilisées :**
   - .NET 10
   - ASP.NET Core
+  - SQL Server
   - EF Core
   - Angular
   - RabbitMQ
