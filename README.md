@@ -26,6 +26,8 @@ Applications Logicielles des SI (Bac+5) **École d'ingénieurs CESI**<img alt="C
 
 - **Description :** : FleetLite — un logiciel de gestion de flotte
 - **Technologies utilisées :**
+  - C#
+  - TypeScript
   - .NET 10
   - ASP.NET Core
   - SQL Server
